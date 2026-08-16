@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanraj Templates — Editable Canva Templates</title>
+<meta name="description" content="Premium, editable Canva templates for Instagram posts, flyers, resumes, wedding invitations and more. Buy once, customize forever.">
+
+<!-- ============================================================
+     EDIT ME: change the <title> above and this description
+     to match your real brand name.
+     ============================================================ -->
+
+<!-- Free Google Fonts (no paid libraries used anywhere on this site) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================== NAVIGATION ============================== -->
+<header class="site-header" id="top">
+  <div class="nav-wrap">
+    <a href="#top" class="logo">
+      <!-- EDIT ME: replace "YourBrand" with your real business name -->
+      Vanraj Templates<span class="logo-dot">.</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#shop">Template Shop</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#shop" class="btn btn-primary nav-cta">Browse Templates</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============================== HOME / HERO ============================== -->
+<section class="hero" id="home">
+  <div class="hero-wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">Editable Canva Templates</p>
+      <h1>Design done.<br>Just add your words.</h1>
+      <p class="hero-sub">
+        Instagram posts, flyers, resumes, wedding invitations and more —
+        every template opens straight in Canva. Swap the text, swap the
+        photos, done in minutes.
+      </p>
+      <div class="hero-actions">
+        <a href="#shop" class="btn btn-primary">Shop Templates</a>
+        <a href="#about" class="btn btn-ghost">How It Works</a>
+      </div>
+      <div class="hero-trust">
+        <span>✓ 100% editable in Canva</span>
+        <span>✓ Instant download</span>
+        <span>✓ No design skills needed</span>
+      </div>
+    </div>
+
+    <!-- Signature visual: a tilted stack of template "cards" that
+         straightens out on hover — stands in for a designer's desk. -->
+    <div class="hero-visual" aria-hidden="true">
+      <div class="stack">
+        <div class="stack-card card-a">
+          <span class="stack-tag">Wedding</span>
+          <div class="stack-lines"><i></i><i></i><i></i></div>
+        </div>
+        <div class="stack-card card-b">
+          <span class="stack-tag">Instagram</span>
+          <div class="stack-lines"><i></i><i></i></div>
+        </div>
+        <div class="stack-card card-c">
+          <span class="stack-tag">Resume</span>
+          <div class="stack-lines"><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TEMPLATE SHOP ============================== -->
+<section class="shop" id="shop">
+  <div class="section-wrap">
+    <p class="eyebrow center">Template Shop</p>
+    <h2 class="section-title center">Pick a template, make it yours</h2>
+    <p class="section-sub center">
+      Every file is a Canva link. Click Buy Now, get instant access,
+      then edit colors, text and photos right inside Canva — free plan works fine.
+    </p>
+
+    <!-- Category filters -->
+    <div class="filters" id="filters">
+      <button class="filter-pill active" data-filter="all">All</button>
+      <button class="filter-pill" data-filter="instagram">Instagram Posts</button>
+      <button class="filter-pill" data-filter="flyers">Flyers</button>
+      <button class="filter-pill" data-filter="resumes">Resumes</button>
+      <button class="filter-pill" data-filter="wedding">Wedding Invitations</button>
+      <button class="filter-pill" data-filter="social">Social Media Kits</button>
+      <button class="filter-pill" data-filter="other">Other</button>
+    </div>
+
+    <!-- ==========================================================
+         PRODUCT GRID
+         To add a new product: copy one .product-card block,
+         change the text, category tag, price and Gumroad link.
+         To use a real photo instead of the placeholder box,
+         replace the <div class="thumb-placeholder">...</div>
+         with: <img src="images/your-file.jpg" alt="Product name">
+         ========================================================== -->
+    <div class="product-grid" id="productGrid">
+
+      <article class="product-card" data-category="instagram">
+        <div class="thumb">
+          <div class="thumb-placeholder">
+            <span>🖼</span>
+            <p>Add preview image<br>(800×1000px)</p>
+          </div>
+          <span class="thumb-badge">Instagram Posts</span>
+        </div>
+        <div class="product-body">
+          <h3>Instagram Carousel Pack</h3>
+          <p class="product-desc">10-slide carousel template for tips, quotes &amp; product reveals.</p>
+          <div class="product-footer">
+            <span class="price">₹299</span>
+            <!-- EDIT ME: replace # with your real Gumroad product link -->
+            <a href="YOUR-GUMROAD-LINK" class="btn btn-buy" target="_blank" rel="noopener">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="instagram">
+        <div class="thumb">
+          <div class="thumb-placeholder">
+            <span>🖼</span>
+            <p>Add preview image<br>(1080×1920px)</p>
+          </div>
+          <span class="thumb-badge">Instagram Posts</span>
+        </div>
+        <div class="product-body">
+          <h3>Reels Cover Bundle</h3>
+          <p class="product-desc">12 matching Reels cover templates to keep your grid on-brand.</p>
+          <div class="product-footer">
+            <span class="price">₹249</span>
+            <a href="YOUR-GUMROAD-LINK" class="btn btn-buy" target="_blank" rel="noopener">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="flyers">
+        <div class="thumb">
+          <div class="thumb-placeholder">
+            <span>🖼</span>
+            <p>Add preview image<br>(1000×1400px)</p>
+          </div>
+          <span class="thumb-badge">Flyers</span>
+        </div>
+        <div class="product-body">
+          <h3>Boutique Sale Flyer Set</h3>
+          <p class="product-desc">5 flyer layouts for sales, launches and seasonal offers.</p>
+          <div class="product-footer">
+            <span class="price">₹349</span>
+            <a href="YOUR-GUMROAD-LINK" class="btn btn-buy" target="_blank" rel="noopener">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="flyers">
+        <div class="thumb">
+          <div class="thumb-placeholder">
+            <span>🖼</span>
+            <p>Add preview image<br>(1000×1400px)</p>
+          </div>
+          <span class="thumb-badge">Flyers</span>
+        </div>
+        <div class="product-body">
+          <h3>Grand Opening Flyer</h3>
+          <p class="product-desc">Bold single-page flyer for store openings and big events.</p>
+          <div class="product-footer">
+            <span class="price">₹299</span>
+            <a href="YOUR-GUMROAD-LINK" class="btn btn-buy" target="_blank" rel="noopener">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="resumes">
+        <div class="thumb">
+          <div class="thumb-placeholder">
+            <span>🖼</span>
+            <p>Add preview image<br>(850×1100px)</p>
+          </div>
+          <span class="thumb-badge">Resumes</span>
+        </div>
+        <div class="product-body">
+          <h3>Modern Resume Template</h3>
+          <p class="product-desc">Clean single-column resume that passes ATS screening.</p>
+          <div class="product-footer">
+            <span class="price">₹199</span>
+            <a href="YOUR-GUMROAD-LINK" class="btn btn-buy" target="_blank" rel="noopener">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="resumes">
+        <div class="thumb">
+          <div class="thumb-placeholder">
+            <span>🖼</span>
+            <p>Add preview image<br>(850×1100px)</p>
+          </div>
+          <span class="thumb-badge">Resumes</span>
+        </div>
+        <div class="product-body">
+          <h3>Creative Resume Pack</h3>
+          <p class="product-desc">3 color variants with matching cover letter template.</p>
+          <div class="product-footer">
+            <span class="price">₹249</span>
+            <a href="YOUR-GUMROAD-LINK" class="btn btn-buy" target="_blank" rel="noopener">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="wedding">
+        <div class="thumb">
+          <div class="thumb-placeholder">
+            <span>🖼</span>
+            <p>Add preview image<br>(1000×1400px)</p>
+          </div>
+          <span class="thumb-badge">Wedding Invitations</span>
+        </div>
+        <div class="product-body">
+          <h3>Wedding Invitation Suite</h3>
+          <p class="product-desc">Invite, RSVP card &amp; thank-you card in a matching set.</p>
+          <div class="product-footer">
+            <span class="price">₹499</span>
+            <a href="YOUR-GUMROAD-LINK" class="btn btn-buy" target="_blank" rel="noopener">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="wedding">
+        <div class="thumb">
+          <div class="thumb-placeholder">
+            <span>🖼</span>
+            <p>Add preview image<br>(1080×1080px)</p>
+          </div>
+          <span class="thumb-badge">Wedding Invitations</span>
+        </div>
+        <div class="product-body">
+          <h3>Save the Date Card</h3>
+          <p class="product-desc">Simple, elegant save-the-date for print or WhatsApp.</p>
+          <div class="product-footer">
+            <span class="price">₹199</span>
+            <a href="YOUR-GUMROAD-LINK" class="btn btn-buy" target="_blank" rel="noopener">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="social">
+        <div class="thumb">
+          <div class="thumb-placeholder">
+            <span>🖼</span>
+            <p>Add preview image<br>(1080×1080px)</p>
+          </div>
+          <span class="thumb-badge">Social Media Kits</span>
+        </div>
+        <div class="product-body">
+          <h3>Full Social Media Kit</h3>
+          <p class="product-desc">30 templates covering posts, stories, highlights &amp; quotes.</p>
+          <div class="product-footer">
+            <span class="price">₹599</span>
+            <a href="YOUR-GUMROAD-LINK" class="btn btn-buy" target="_blank" rel="noopener">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="other">
+        <div class="thumb">
+          <div class="thumb-placeholder">
+            <span>🖼</span>
+            <p>Add preview image<br>(1000×1400px)</p>
+          </div>
+          <span class="thumb-badge">Other</span>
+        </div>
+        <div class="product-body">
+          <h3>Restaurant Menu Card</h3>
+          <p class="product-desc">Print-ready menu template, easy to update seasonally.</p>
+          <div class="product-footer">
+            <span class="price">₹249</span>
+            <a href="YOUR-GUMROAD-LINK" class="btn btn-buy" target="_blank" rel="noopener">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <!-- END PRODUCT GRID -->
+
+    <p class="filter-empty" id="filterEmpty" hidden>No templates in this category yet — check back soon.</p>
+  </div>
+</section>
+
+<!-- ============================== ABOUT ============================== -->
+<section class="about" id="about">
+  <div class="section-wrap about-grid">
+    <div class="about-visual" aria-hidden="true">
+      <div class="about-frame">
+        <span>🖼</span>
+        <p>Add a photo of you / your workspace here</p>
+      </div>
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow">About Vanraj Templates</p>
+      <h2>Templates built for people who don't have time to start from scratch</h2>
+      <p>
+        I design ready-to-edit Canva templates so you can put out
+        professional-looking posts, flyers and cards without hiring a
+        designer or learning design software. Every template is built
+        the way I'd build it for a paying client — clean layout, readable
+        type, and colors that actually go together.
+      </p>
+      <p>
+        You buy once, get a Canva link, make it yours in minutes, and
+        reuse it as many times as you like.
+      </p>
+      <div class="about-points">
+        <div class="point">
+          <h4>Edit in Canva</h4>
+          <p>No design software to install — everything opens in the free Canva editor.</p>
+        </div>
+        <div class="point">
+          <h4>Instant delivery</h4>
+          <p>Buy Now sends you straight to your download — no waiting.</p>
+        </div>
+        <div class="point">
+          <h4>Made to be reused</h4>
+          <p>Duplicate the design and swap in new text or photos anytime.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FAQ ============================== -->
+<section class="faq" id="faq">
+  <div class="section-wrap">
+    <p class="eyebrow center">FAQ</p>
+    <h2 class="section-title center">Good to know before you buy</h2>
+
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Do I need a paid version of Canva?</summary>
+        <p>No. Most templates work on the free Canva plan. A few premium templates may use elements that require Canva Pro — this is always mentioned in the product description.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I receive the template after buying?</summary>
+        <p>After payment, you'll get a link to the template — click it and choose "Use template" in Canva. It opens directly in your own Canva account, ready to edit.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I use these for client work?</summary>
+        <p>Yes — templates can be edited and used for your own posts or for client projects. Reselling or redistributing the raw template file itself isn't allowed.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you offer refunds?</summary>
+        <p>Because these are digital files delivered instantly, all sales are final. If a link isn't working, contact me and I'll fix it right away.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I request a custom template?</summary>
+        <p>Yes — reach out through the contact form with what you need and I'll get back to you with pricing and timeline.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CONTACT ============================== -->
+<section class="contact" id="contact">
+  <div class="section-wrap contact-grid">
+    <div class="contact-copy">
+      <p class="eyebrow">Contact</p>
+      <h2>Questions? Custom request?</h2>
+      <p>Fill the form and it'll open your email app with everything filled in — or reach out directly on the details below.</p>
+      <ul class="contact-details">
+        <!-- EDIT ME: put your real email / phone / Instagram here -->
+        <li>📧 YOUR-EMAIL@example.com</li>
+        <li>📱 +91 00000 00000</li>
+        <li>📷 @yourbrand.templates</li>
+      </ul>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required placeholder="Your name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required placeholder="you@example.com">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required placeholder="Tell me what you're looking for..."></textarea>
+
+      <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+      <p class="form-status" id="formStatus" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="site-footer">
+  <div class="section-wrap footer-wrap">
+    <a href="#top" class="logo">Vanraj Templates<span class="logo-dot">.</span></a>
+    <nav class="footer-nav">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="footer-note">© <span id="year"></span> YourBrand. All templates are for personal &amp; client use — not for resale.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
